@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+vendor/
+bower_components/
+
+# Archivos de entorno
+.env
+.env.local
+.env.production
+config.local.js
+
+# Logs y temporales
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.npm/
+
+# Archivos de compilación
+dist/
+build/
+out/
+.next/
+
+# Archivos del sistema
+.DS_Store      # macOS
+Thumbs.db      # Windows
+*.swp          # Vim
+.vscode/       # VS Code settings (opcional)
+
+# Otros
+coverage/      # Reportes de testing
+*.zip
+*.tar.gz
